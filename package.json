@@ -5,8 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "tsdown --watch",
-    "build:tsdown": "tsdown",
-    "build:vite": "vite build"
+    "build": "tsdown"
   },
   "devDependencies": {
     "tsdown": "0.17.0",
